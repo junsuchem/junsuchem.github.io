@@ -1,0 +1,27 @@
+name: Sync publications
+on:
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency: sync-publications
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/sync_publications.py
+      - uses: peter-evans/create-pull-request@22a9089034f40e5a961c8808d113e2c98fb63676 # v7
+        with:
+          branch: automation/sync-publications
+          add-paths: pubs-data.js
+          title: Update publication list from Crossref
+          commit-message: Add publications from Crossref
+          body: |
+            New journal articles indexed for [Junsu Ha's ORCID](https://orcid.org/0000-0002-0642-351X).
+            Review author roles and compare submitted manuscripts with the [Scholar profile](https://scholar.google.com/citations?user=CnOzbEoAAAAJ) before merging.
