@@ -18,6 +18,18 @@
 
 const publications = [
   {
+    journal: "ChemRxiv",
+    year: "2026",
+    status: "Submitted",
+    role: "Co-author",
+    title: "Rapid discovery of a diverse family of templated zirconium–ellagate MOFs",
+    authors: 'Erik Svensson Grape<sup>†</sup>, Alfredo Lopez-Olvera<sup>†</sup>, Yan Zheng<sup>†</sup>, <span class="me">Junsu Ha</span>, Yu Xia, Jeanne Crebier, Tom Willhammar*, A. Ken Inge*',
+    journalFull: "<em>ChemRxiv</em>, <strong>2026</strong>, submitted.",
+    note: "",
+    link: "",
+    toc: ""
+  },
+   {
     journal: "",
     year: "2026",
     status: "Submitted",
@@ -26,7 +38,7 @@ const publications = [
     authors: 'Jaewoo Park, Minji Jung, <span class="me">Junsu Ha</span>, Jung Heum Yoon, Jonghyeok Park, Hoi Ri Moon*, Wonyoung Choe*, Hyunchul Oh*',
     journalFull: "<strong>2026</strong>, submitted.",
     note: "",
-    link: "",
+    link: "https://chemrxiv.org/doi/full/10.26434/chemrxiv-2024-n90rn/v3",
     toc: ""
   },
   {
