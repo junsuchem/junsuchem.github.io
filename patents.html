@@ -141,9 +141,9 @@
    각 필드 설명:
    - country    : 출원/등록 국가 (배지에 표시, 예: "KR", "US", "PCT")
    - status     : "Granted" | "Pending" | "Filed" 등 (배지 색상이 자동으로 바뀜)
-   - title      : 특허명
-   - inventors  : 발명자 목록 문자열. 본인 이름은
-                  <span class="me">Ha, J.</span> 처럼 감싸면 밑줄로 강조됩니다.
+   - title      : 특허명. 국내 특허는 "한국어 제목 (영어 제목)" 순서로 적습니다.
+   - inventors  : Publications와 같은 표기로 발명자 풀네임을 원문 순서대로 적습니다.
+                  <span class="me">Junsu Ha</span>로 본인 이름을 강조합니다.
    - meta       : 출원번호/등록번호, 출원일/등록일 등 (예: "Application No. 10-2026-XXXXXXX, filed 2026.03.15")
    - link       : 특허 상세 페이지 링크 (KIPRIS, Google Patents 등). 없으면 "" 로 둘 것
    ============================================================ */
@@ -151,25 +151,25 @@
   const patents = [
     {
       country: "KR",
-      status: "Pending",
-      title: "[Patent title]",
-      inventors: '<span class="me">Ha, J.</span>; Co-inventor, A.;',
-      meta: "Application No. 10-2026-XXXXXXX, filed 2026.MM.DD",
-      link: ""
+      status: "Published application",
+      title: "3차원 다공성 네트워크 구조의 금속-유기 골격 구조체, 이를 포함하는 흡착제, 및 상기 3차원 다공성 네트워크 구조의 금속-유기 골격 구조체의 제조방법 (Metal-organic framework with 3-dimensional porous network structure, adsorbent including the same, and method of preparing the metal-organic framework with 3-dimensional porous network structure)",
+      inventors: 'Hoi Ri Moon, <span class="me">Junsu Ha</span>, Youn-Sang Bae, Kwang Hyun Oh, Jihyun Park, SeungJin Lee',
+      meta: "Application No. 10-2024-0157466, filed 2024.11.07; Publication No. 10-2026-0068565, published 2026.05.14",
+      link: "https://www.kipris.or.kr/khome/detail/newWindow.do?applno=1020240157466&right=kpat"
     },
     {
-      country: "PCT",
+      country: "KR",
       status: "Granted",
-      title: "[Patent title]",
-      inventors: '<span class="me">Ha, J.</span>; Co-inventor, B.; Co-inventor, C.;',
-      meta: "Patent No. XX-XXXXXXX, granted 2025.MM.DD",
-      link: "https://patents.google.com/patent/XXXXXXX"
+      title: "액체수소의 저장 및 운송 시스템 (Liquid hydrogen storage and transportation systems)",
+      inventors: 'Hyunchul Oh, Hoi Ri Moon, <span class="me">Junsu Ha</span>, Jaewoo Park',
+      meta: "Application No. 10-2022-0120316, filed 2022.09.22; Patent No. 10-2742904, granted 2024.12.10",
+      link: "https://www.kipris.or.kr/khome/detail/newWindow.do?applno=1020220120316&right=kpat"
     }
-    // 새 특허 추가 시 여기 아래에 { ... }, 형태로 계속 이어 붙이면 됩니다.
   ];
 
   const listEl = document.getElementById("pat-list");
   const total = patents.length;
+  if (!total) listEl.textContent = "No patents are listed yet.";
 
   patents.forEach((pat, i) => {
     const number = total - i;
