@@ -26,7 +26,7 @@ const publications = [
     authors: 'Erik Svensson Grape<sup>†</sup>, Alfredo Lopez-Olvera<sup>†</sup>, Yan Zheng<sup>†</sup>, <span class="me">Junsu Ha</span>, Yu Xia, Jeanne Crebier, Tom Willhammar*, A. Ken Inge*',
     journalFull: "<em>ChemRxiv</em>, <strong>2026</strong>, submitted.",
     note: "",
-    link: "",
+    link: "https://chemrxiv.org/doi/full/10.26434/chemrxiv-2024-n90rn/v3",
     toc: ""
   },
    {
@@ -38,7 +38,7 @@ const publications = [
     authors: 'Jaewoo Park, Minji Jung, <span class="me">Junsu Ha</span>, Jung Heum Yoon, Jonghyeok Park, Hoi Ri Moon*, Wonyoung Choe*, Hyunchul Oh*',
     journalFull: "<strong>2026</strong>, submitted.",
     note: "",
-    link: "https://chemrxiv.org/doi/full/10.26434/chemrxiv-2024-n90rn/v3",
+    link: "",
     toc: ""
   },
   {
